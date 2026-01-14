@@ -1,0 +1,8 @@
+{
+  "name": "WAI-Soft POS & Inventory",
+  "description": "A comprehensive PWA for point-of-sale and inventory management with offline-first support, barcode scanning, and geolocation tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
